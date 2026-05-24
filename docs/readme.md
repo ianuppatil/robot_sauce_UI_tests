@@ -93,6 +93,7 @@ After execution, Robot reports are available in `reports/`:
 ## GitHub Actions
 
 Pipeline file: `.github/workflows/robot-ui.yml`
+This can be used for pipeline
 
 Current pipeline runs on `windows-latest`, installs dependencies, executes the suite, and uploads `reports/` artifacts.
 
